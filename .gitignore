@@ -1,0 +1,9 @@
+﻿# Simulation outputs & waveforms
+*.vvp
+*.vcd
+*.out
+sim/
+
+# Python cache
+__pycache__/
+*.pyc
