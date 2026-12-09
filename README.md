@@ -1,4 +1,6 @@
 @"
+[![RTL & Python Regression CI](https://github.com)](https://github.com)
+
 # Digital Design & RTL Verification - Week 1
 
 SystemVerilog RTL designs, self-checking testbenches (`iverilog`), and Python behavioral models verified via an automated regression runner (`run_week1.py`).
