@@ -1,4 +1,4 @@
-﻿[![RTL & Python Regression CI](https://github.com)](https://github.com)
+﻿[![RTL & Python Regression CI](https://github.com/Kprakash8-a/digital-design-rtl-week1/actions/workflows/ci.yml/badge.svg)](https://github.com/Kprakash8-a/digital-design-rtl-week1/actions/workflows/ci.yml)
 
 # Digital Design & RTL Verification - Week 1
 
