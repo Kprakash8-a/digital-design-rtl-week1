@@ -14,4 +14,3 @@ SystemVerilog RTL designs, self-checking testbenches (`iverilog`), and Python be
 ```bash
 python run_week1.py
 ```
-"@ | Out-File -Encoding utf8 README.md
