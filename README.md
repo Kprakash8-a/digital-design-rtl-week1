@@ -1,4 +1,4 @@
-[![RTL & Python Regression CI](https://github.com)](https://github.com)
+﻿[![RTL & Python Regression CI](https://github.com)](https://github.com)
 
 # Digital Design & RTL Verification - Week 1
 
